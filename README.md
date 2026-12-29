@@ -78,35 +78,6 @@ I enjoy turning ideas into structured, reliable software—combining clean probl
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <a href="https://github.com/Mathavan-N">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=Mathavan-N&show_icons=true&bg_color=0d1117&title_color=34d399&icon_color=10b981&text_color=e5e7eb&border_color=065f46&border_radius=10" alt="Mathavan-N GitHub Stats" />
-  </a>
-  <a href="https://github.com/Mathavan-N">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mathavan-N&layout=compact&bg_color=0d1117&title_color=34d399&text_color=e5e7eb&border_color=065f46&border_radius=10" alt="Mathavan-N Top Languages" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/Mathavan-N">
-    <img src="https://streak-stats.demolab.com?user=Mathavan-N&background=0d1117&border=065f46&stroke=065f46&ring=10b981&fire=34d399&currStreakNum=ecfdf5&sideNums=ecfdf5&currStreakLabel=34d399&sideLabels=9ca3af&dates=6ee7b7&border_radius=10&timezone=Asia%2FKolkata" alt="Mathavan-N GitHub Streak" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <a href="https://github.com/Mathavan-N">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mathavan-N&bg_color=0d1117&color=34d399&line=10b981&point=ecfdf5&area=true&area_color=065f46&border_color=065f46&radius=10&custom_title=Contribution%20Activity" width="96%" alt="Mathavan-N Contribution Activity Graph" />
-  </a>
-</div>
-
----
-
 ## 🌐 Connect With Me
 
 <div align="center">
